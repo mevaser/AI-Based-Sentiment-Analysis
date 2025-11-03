@@ -1,0 +1,54 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# === Virtual environment ===
+venv/
+.env
+.env.bak
+.env.*
+.venv/
+env/
+ENV/
+
+# === Data & Output Files ===
+articles.json
+sentiment_partial.xlsx
+sentiment_comparison.xlsx
+*.csv
+*.xls
+*.xlsx
+*.parquet
+*.jsonl
+*.zip
+*.gz
+
+# === IDE & System files ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.tmp
+
+# === Credentials & Keys ===
+*.json
+*.key
+credentials/
+token_*
+api_key_*
+service_account_*
+
+# === Browser Drivers ===
+.undetected_chromedriver/
+chrome-win64/
+chromedriver.exe
+
+# === Misc ===
+__cache__/
+*.ipynb_checkpoints
